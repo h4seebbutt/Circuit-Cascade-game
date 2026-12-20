@@ -1,11 +1,4 @@
-#define _CRT_SECURE_NO_WARNINGS      // must be the very first line
-// ============================================================
-// Circuit Cascade - Phase 3 (functions and files)
-// Name: ________   Roll No: ________
-// Same game as Phase 2, rebuilt with functions.
-// High scores are kept in highscores.txt.
-// No global variables (constants only), no string/vector/classes.
-// ============================================================
+#define _CRT_SECURE_NO_WARNINGS 
 #include <iostream>
 #include <iomanip>
 #include <fstream>
@@ -17,7 +10,7 @@ using namespace std;
 // ===== STARTER DATA (constants, tables) =====
 const int ROWS = 8;
 const int COLS = 8;
-const int CELLS = ROWS * COLS;          // 64
+const int CELLS = ROWS * COLS;
 
 const int STRAIGHT = 0;
 const int CORNER = 1;
@@ -288,10 +281,14 @@ bool parseInt(const char text[], int& value)
 // Returns UP, RIGHT, DOWN, LEFT, or -1 if it is not a direction.
 int parseDirection(const char token[])
 {
-	if (strcmp(token, "U") == 0 || strcmp(token, "UP") == 0)    return UP;
-	if (strcmp(token, "R") == 0 || strcmp(token, "RIGHT") == 0) return RIGHT;
-	if (strcmp(token, "D") == 0 || strcmp(token, "DOWN") == 0)  return DOWN;
-	if (strcmp(token, "L") == 0 || strcmp(token, "LEFT") == 0)  return LEFT;
+	if (strcmp(token, "U") == 0 || strcmp(token, "UP") == 0)
+		return UP;
+	if (strcmp(token, "R") == 0 || strcmp(token, "RIGHT") == 0)
+		return RIGHT;
+	if (strcmp(token, "D") == 0 || strcmp(token, "DOWN") == 0) 
+		return DOWN;
+	if (strcmp(token, "L") == 0 || strcmp(token, "LEFT") == 0) 
+		return LEFT;
 	return -1;
 }
 
